@@ -1,6 +1,6 @@
-<!-- <h1>📧 E-mail Black friday</h1>
+<h1>📧 E-mail Innovate Company</h1>
 
-Este projeto apresenta um e-mail de Black Friday desenvolvido com foco em estrutura limpa, boas práticas e compatibilidade entre clientes de e-mail. O template original foi obtido na plataforma Stripo.<br> **Créditos:** crédito ao criador do design e à comunidade Stripo pela base do layout.
+Este projeto apresenta um e-mail desenvolvido com foco em estrutura limpa, boas práticas e compatibilidade entre clientes de e-mail. O template original foi obtido na plataforma Canvas.<br> **Créditos:** crédito ao criador do design e à comunidade Canvas pela base do layout.
 <br>
 <br>
 <h1>🛠️ Tecnologias utilizadas</h1>
@@ -73,22 +73,15 @@ Este projeto apresenta um e-mail de Black Friday desenvolvido com foco em estrut
 
 <table width="100%">
   <tr>
-    <td width="50%" valign="top"><video src="https://github.com/user-attachments/assets/3cd88a3f-6f16-487b-b1c7-ab9973b78ca5" width="30%" controls></video>
+    <td width="50%" valign="top"><video src="https://github.com/user-attachments/assets/03f0ef78-33b5-4f2c-af53-3e24a8f3b8e7" controls></video>
     </td>
-    <td width="50%" align="center"><video src="https://github.com/user-attachments/assets/fbfb53ff-f6f0-4cbc-abfb-1d8458013318" width="70%" controls></video>
+    <td width="50%" align="center"><video src="https://github.com/user-attachments/assets/ab18da55-0378-4d82-af67-52bf9a7e7aa8" controls></video>
     </td>
   </tr>
 </table>
 
+<img width="1920" height="3818" alt="screencapture-127-0-0-1-5500-index-html-2025-11-07-14_49_48" src="https://github.com/user-attachments/assets/d11a7034-6fab-4911-a823-c6627d4dfdf4" />
+
+
+
 </div>
-
-
-
-
-
-
-
-
-
-
- -->
